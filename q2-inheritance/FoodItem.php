@@ -1,3 +1,9 @@
+//Justina Asiedu
+
+//22471287
+
+//q2-inheritance
+
 <?php
 
 require_once "Product.php";
